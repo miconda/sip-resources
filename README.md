@@ -188,6 +188,7 @@ SIP softphones running on web browser based on WebRTC standards:
 SIP libraries written in C, C++, Java, Go, Rust, Python, PHP, Erlang, ...:
 
 * [BareSIP](https://github.com/baresip/baresip) :star:
+* [baresip-python](https://github.com/daily-co/baresip-python) :star:
 * [ersip](https://github.com/poroh/ersip) :star:
 * [eXoSIP](https://github.com/aurelihein/exosip) :star:
 * [ezk sip - rust](https://github.com/kbalt/ezk) :star:
