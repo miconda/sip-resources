@@ -345,6 +345,7 @@ SIP libraries written in JavaScript:
 ### SIP-Related Add-Ons
 
 * [SIMULAP Plugin SIP](https://github.com/SIMULAP/simulap-plugin-sip) :star: - SIP connectivity to Apache JMeter
+* [CUBE SIP Profile Tester](https://iptbuzz.github.io/cube-sip-profile-tester/) :star: - shows in the browser what a Cisco CUBE SIP profile changes in a SIP message
 
 ### RTC Events
 
